@@ -1,0 +1,5 @@
+{
+  "name": "Blue Dot Notes",
+  "description": "A calm, intelligent system for capturing and routing ideas. Notes expire in 72 hours to prevent doom piles, encouraging action and clarity.",
+  "requestFramePermissions": []
+}
